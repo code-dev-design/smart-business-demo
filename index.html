@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171310" />
+  <title>NOIR Café | BUSINESS Restaurant OS Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=DM+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="business.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar shell">
+      <a class="brand" href="#top" aria-label="NOIR Café">
+        <img class="brand-logo hidden" data-brand-logo alt="شعار المطعم"><span class="brand-mark" data-brand-fallback data-brand-mark>N</span>
+        <span>
+          <b data-brand-name>NOIR</b>
+          <small data-brand-subtitle>Café & Kitchen</small>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <button id="businessBtn" class="business-nav-btn">نظام المطعم</button><button id="ordersBtn" class="ghost-btn">إدارة التوصيل</button><button id="adminBtn" class="ghost-btn">إدارة المنيو</button><button id="cartBtn" class="cart-nav-btn">السلة <span id="cartCount" class="cart-count hidden">0</span></button>
+        <button class="icon-btn" id="themeBtn" aria-label="تبديل المظهر">◐</button>
+      </div>
+    </nav>
+
+    <section class="hero-content shell" id="top">
+      <div>
+        <span class="eyebrow" id="heroEyebrow">BUSINESS — MENU + ORDER + DELIVERY + POS</span>
+        <h1><span id="heroTitle1">اختار مزاجك،</span><br><em id="heroTitle2">والباقي علينا.</em></h1>
+        <p id="heroText">منظومة مطعم متكاملة: منيو QR وطلبات ودليفري للزبون، مع كاشير وطاولات وشفت وصندوق وتقارير ضمن نفس النظام ونفس المنتجات.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="primary-btn">استكشف المنيو</a>
+          <button class="secondary-btn" data-open-business>تجربة الكاشير <span>←</span></button>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="مشروب اليوم">
+        <div class="hero-art">
+          <div class="coffee-cup"><span></span></div>
+          <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+        </div>
+        <div class="hero-card-info">
+          <span>اختيار اليوم</span>
+          <b>Iced Spanish Latte</b>
+          <strong>45,000 <small>ل.س</small></strong>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="quick-info shell">
+      <div><span>◷</span><p><b>مفتوح اليوم</b><small id="brandHours">10:00 ص — 12:00 م</small></p></div>
+      <div><span>⌖</span><p><b id="brandLocation">حلب — الفرقان</b><small>مشاهدة الموقع</small></p></div>
+      <div><span>★</span><p><b id="brandRating">4.9 تقييم</b><small id="brandReviews">+1,200 تجربة</small></p></div>
+    </section>
+
+    <section class="menu-section shell" id="menu">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow dark">OUR MENU</span>
+          <h2>شو عبالك اليوم؟</h2>
+        </div>
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="دوّر على مشروب أو طبق..." />
+        </label>
+      </div>
+
+      <div class="categories" id="categories"></div>
+      <div class="products-grid" id="products"></div>
+      <div id="emptyState" class="empty-state hidden">ما لقينا شي بهالاسم. جرّب كلمة تانية.</div>
+    </section>
+
+    <section class="offer-wrap shell" id="offer">
+      <div class="offer-card">
+        <div class="offer-copy">
+          <span id="offerLabel">عرض اليوم</span>
+          <h3><span id="offerTitle">قهوة + حلو</span><br><em id="offerSubtitle">بسعر ألطف.</em></h3>
+          <p id="offerText">اختار أي قهوة باردة مع قطعة San Sebastian واستفيد من خصم خاص اليوم.</p>
+          <button class="white-btn" id="offerButton">شوف العرض</button>
+        </div>
+        <div class="offer-visual"><img id="offerCustomImage" class="offer-custom-image hidden" alt="صورة العرض"><div id="offerDefaultArt"><div class="dessert"></div><div class="cold-cup"></div></div></div>
+      </div>
+    </section>
+
+
+    <section class="business-integration shell">
+      <div class="business-integration-copy">
+        <span class="eyebrow dark">ONE CONNECTED SYSTEM</span>
+        <h2>طلب الزبون يوصل لنفس كاشير المطعم.</h2>
+        <p>المنتجات والأسعار موحّدة. الطلب القادم من الـQR يظهر فوراً ضمن طلبات الأونلاين، والكاشير يقدر يقبله ويفتحه كفاتورة، بينما طلبات الصالة والسفري تدخل بنفس الصندوق والتقارير.</p>
+        <button class="primary-btn" data-open-business>فتح لوحة BUSINESS</button>
+      </div>
+      <div class="business-integration-flow">
+        <div><span>▦</span><b>منيو QR</b><small>اختيار وطلب</small></div>
+        <i>←</i>
+        <div><span>◎</span><b>طلبات موحدة</b><small>أونلاين وصالة</small></div>
+        <i>←</i>
+        <div><span>▤</span><b>POS</b><small>فاتورة ودفع</small></div>
+        <i>←</i>
+        <div><span>▥</span><b>تقارير</b><small>كل المبيعات</small></div>
+      </div>
+    </section>
+
+    <section class="feature-strip shell">
+      <div><b>تعديل مباشر</b><span>غيّر السعر أو المنتج من لوحة التحكم.</span></div>
+      <div><b>QR ثابت</b><span>نفس الرمز حتى لو تغيّر المنيو.</span></div>
+      <div><b>يعمل على كل جهاز</b><span>موبايل، تابلت أو كمبيوتر.</span></div>
+      <div><b>نظام موحّد</b><span>المنيو والكاشير والطلبات بنفس البيانات.</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <div class="brand footer-brand"><img class="brand-logo hidden" data-brand-logo alt="شعار المطعم"><span class="brand-mark" data-brand-fallback data-brand-mark>N</span><span><b data-brand-name>NOIR</b><small data-brand-subtitle>Café & Kitchen</small></span></div>
+      <p>Demo BUSINESS — منيو + طلبات + دليفري + كاشير وإدارة مطعم ضمن مشروع واحد.</p>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel product-modal-panel">
+      <button class="modal-close" data-close-modal>×</button>
+      <div id="modalVisual" class="modal-visual"></div>
+      <div class="modal-body">
+        <span id="modalCategory" class="eyebrow dark"></span>
+        <h3 id="modalName"></h3>
+        <p id="modalDesc"></p>
+        <div id="sizeOptions" class="option-group"></div>
+        <div id="extraOptions" class="option-group"></div>
+        <label class="note-field">ملاحظات خاصة
+          <textarea id="noteInput" placeholder="مثلاً: بدون سكر، ثلج خفيف..."></textarea>
+        </label>
+        <div class="modal-total">
+          <div><small>السعر النهائي</small><strong id="modalPrice">0</strong></div>
+          <button class="primary-btn compact" id="doneBtn">أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Admin Modal -->
+  <div class="modal" id="adminModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-admin></div>
+    <div class="modal-panel admin-panel full-admin">
+      <button class="modal-close" data-close-admin>×</button>
+      <div class="admin-head">
+        <div><span class="eyebrow dark">SMART MENU ADMIN</span><h3>لوحة إدارة المنيو</h3><p>خصص المطعم والمنيو بالكامل، واحفظ نسخة لكل عميل.</p></div>
+        <span class="demo-chip">قابل للتعديل</span>
+      </div>
+      <div class="admin-stats">
+        <div><small>الأصناف</small><b id="statProducts">0</b></div>
+        <div><small>الظاهر حالياً</small><b id="statVisible">0</b></div>
+        <div><small>الأقسام</small><b id="statCategories">0</b></div>
+      </div>
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-tab="brand">الهوية</button>
+        <button class="admin-tab" data-tab="categories">الأقسام</button>
+        <button class="admin-tab" data-tab="products">المنتجات</button>
+        <button class="admin-tab" data-tab="offers">العروض</button>
+        <button class="admin-tab" data-tab="data">نسخ البيانات</button>
+      </div>
+      <div id="adminContent"></div>
+      <div class="admin-tip">ملاحظة: هذه نسخة Demo ثابتة لـ GitHub Pages؛ الحفظ الحالي داخل متصفح الجهاز. للتشغيل التجاري الحقيقي نربطها لاحقاً بقاعدة بيانات وتسجيل دخول.</div>
+    </div>
+  </div>
+
+
+  <!-- Cart Modal -->
+  <div class="modal" id="cartModal" aria-hidden="true"><div class="modal-backdrop" data-close-cart></div><div class="modal-panel cart-panel"><button class="modal-close" data-close-cart>×</button><div class="cart-head"><span class="eyebrow dark">YOUR ORDER</span><h3>سلة الطلب</h3><p>راجع الكميات والتخصيصات قبل إرسال الطلب.</p></div><div id="cartItems" class="cart-items"></div><div class="cart-summary"><span>الإجمالي</span><strong id="cartTotal">0</strong></div><button id="checkoutBtn" class="primary-btn full-btn">متابعة وإدخال البيانات</button></div></div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" aria-hidden="true"><div class="modal-backdrop" data-close-checkout></div><div class="modal-panel checkout-panel delivery-checkout"><button class="modal-close" data-close-checkout>×</button><span class="eyebrow dark">DELIVERY CHECKOUT</span><h3>بيانات الطلب والتوصيل</h3><div class="form-grid two"><label class="form-field">الاسم<input id="customerName" placeholder="اسم الزبون"></label><label class="form-field">رقم الهاتف<input id="customerPhone" placeholder="09xxxxxxxx"></label></div><div class="checkout-types three"><label><input type="radio" name="orderType" value="delivery" checked><span>توصيل للعنوان</span></label><label><input type="radio" name="orderType" value="pickup"><span>استلام من المطعم</span></label><label><input type="radio" name="orderType" value="takeaway"><span>سفري</span></label></div><div id="deliveryFields"><div class="form-grid two"><label class="form-field">منطقة التوصيل<select id="deliveryZone"></select></label><label class="form-field">وقت التوصيل<select id="deliveryTime"></select></label><label class="form-field span-2">العنوان بالتفصيل<input id="customerAddress" placeholder="الحي، الشارع، جانب علامة معروفة..."></label></div><div class="location-box"><div><b>تحديد الموقع على الخريطة</b><small id="locationStatus">اختياري — يساعد السائق بالوصول أسرع.</small></div><button id="locateBtn" type="button" class="small-secondary">استخدم موقعي</button><a id="mapPreview" class="small-primary hidden" target="_blank">فتح الموقع</a></div></div><label class="form-field">ملاحظة عامة<textarea id="orderNote" placeholder="أي ملاحظة على الطلب أو العنوان..."></textarea></label><div class="checkout-total-box"><span>الطلب <b id="checkoutSubtotal">0</b></span><span>التوصيل <b id="checkoutDeliveryFee">0</b></span><strong>الإجمالي <b id="checkoutGrandTotal">0</b></strong></div><div id="minimumWarning" class="minimum-warning hidden"></div><button id="placeOrderBtn" class="primary-btn full-btn">تأكيد الطلب</button></div></div>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal" aria-hidden="true"><div class="modal-backdrop" data-close-success></div><div class="modal-panel success-panel"><button class="modal-close" data-close-success>×</button><div class="success-icon">✓</div><span class="eyebrow dark">ORDER CREATED</span><h3>تم تجهيز الطلب</h3><p>رقم الطلب <b id="successOrderNo"></b></p><div class="tracking-steps"><span class="active">جديد</span><span>مقبول</span><span>قيد التحضير</span><span>خرج للتوصيل</span><span>تم التسليم</span></div><strong id="successTotal"></strong><a id="sendWhatsapp" target="_blank" class="whatsapp-btn">إرسال الطلب على WhatsApp</a><button class="small-secondary" data-close-success>العودة للمنيو</button></div></div>
+
+  <!-- Delivery Admin -->
+  <div class="modal" id="ordersModal" aria-hidden="true"><div class="modal-backdrop" data-close-orders></div><div class="modal-panel orders-panel delivery-admin-panel"><button class="modal-close" data-close-orders>×</button><div class="admin-head"><div><span class="eyebrow dark">DELIVERY ADMIN</span><h3>إدارة الطلبات والتوصيل</h3><p>تابع الطلب من لحظة وصوله حتى التسليم، وأدر مناطق التوصيل والعملاء.</p></div><span class="demo-chip">DELIVERY Demo</span></div><div class="orders-stats six"><div><small>الكل</small><b id="osTotal">0</b></div><div><small>جديدة</small><b id="osNew">0</b></div><div><small>مقبولة</small><b id="osAccepted">0</b></div><div><small>تحضير</small><b id="osPreparing">0</b></div><div><small>بالطريق</small><b id="osOut">0</b></div><div><small>تم التسليم</small><b id="osDelivered">0</b></div></div><div class="admin-tabs delivery-tabs"><button class="delivery-tab active" data-delivery-tab="orders">الطلبات</button><button class="delivery-tab" data-delivery-tab="zones">مناطق التوصيل</button><button class="delivery-tab" data-delivery-tab="customers">العملاء</button><button class="delivery-tab" data-delivery-tab="settings">الإعدادات</button></div><div id="deliveryAdminContent"></div></div></div>
+
+  <!-- Review Modal -->
+  <div class="modal" id="reviewModal" aria-hidden="true"><div class="modal-backdrop" data-close-review></div><div class="modal-panel success-panel"><button class="modal-close" data-close-review>×</button><div class="success-icon">★</div><h3>كيف كانت تجربتك؟</h3><p>طلب <b id="reviewOrderNo"></b> تم تسليمه. تقييمك بيساعد المطعم يتحسن.</p><a id="reviewLink" target="_blank" class="primary-btn full-btn">قيّم تجربتك</a><button class="small-secondary" data-close-review>لاحقاً</button></div></div>
+  <!-- Unified BUSINESS dashboard -->
+  <div class="biz-shell" id="businessShell" aria-label="نظام إدارة المطعم"></div>
+  <div class="biz-receipt-modal" id="bizReceiptModal">
+    <div class="biz-receipt-card">
+      <div class="biz-panel-head"><div><h3>معاينة الفاتورة</h3><p>جاهزة للطباعة الحرارية في النسخة التجارية.</p></div></div>
+      <pre class="biz-receipt" id="bizReceiptText"></pre>
+      <div class="biz-receipt-actions"><button class="biz-btn soft" id="bizReceiptClose">إغلاق</button><button class="biz-btn primary" id="bizReceiptPrint">طباعة</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast">تم تحديث المنيو مباشرة ✓</div>
+  <script src="app.js"></script>
+  <script src="order.js"></script>
+  <script src="business.js"></script>
+</body>
+</html>
